@@ -1,22 +1,54 @@
-# 💫 About Me:
-Hi, I'm Salon Gautam 👋
+<h1 align="center">Hi, I'm Salon Gautam 👋</h1>
+<h3 align="center">Software Engineer & Founder of <a href="https://aiverotech.vercel.app">AiveroTech</a> — building web apps, mobile apps and AI automation from Nepal 🇳🇵</h3>
 
-I’m a Software Engineer specializing in building scalable web and mobile applications, along with AI-powered automation systems. I focus on creating efficient, user-friendly solutions that solve real-world problems and streamline workflows.
-
-I combine modern frontend technologies with powerful backend systems and automation tools to deliver complete end-to-end solutions.
-
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/salongautam) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/saalon.gautam) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)]([https://instagram.com/https://www.instagram.com/salongautam/](https://www.instagram.com/salongautam/)) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/https://www.linkedin.com/in/salon-gautam-3633b1248/](https://www.linkedin.com/in/salon-gautam-3633b1248/)) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mimcry&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mimcry&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mimcry&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://aiverotech.vercel.app"><img src="https://img.shields.io/badge/AiveroTech-Website-C2410C?style=for-the-badge&logoColor=white" alt="AiveroTech website"></a>
+  <a href="https://www.linkedin.com/in/salon-gautam-3633b1248/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/saalon.gautam"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="mailto:YOUR_EMAIL@aiverotech.com"><img src="https://img.shields.io/badge/Email-Contact-0F1629?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mimcry&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🚀 About me
+
+- 🏢 Founder of **AiveroTech**, a software studio in Kathmandu building for clients in Nepal and abroad
+- 💻 Full-stack developer: **Next.js, React, React Native, Node.js, Django/DRF**
+- 🤖 Building **AI chatbots, AI agents and workflow automation** for real businesses
+- ⚙️ Automation with **n8n**: connecting apps, CRMs, email, WhatsApp and AI into hands-free workflows
+- 🌍 Delivered a production booking platform for a **New York City** limousine company
+- 📫 Open to freelance, contract and agency partnership work: **[let's talk](https://aiverotech.vercel.app/#contact)**
+
+---
+
+### 🛠️ Featured work
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[HiLux Limo](https://www.nychiluxlimo.com)** | Booking and dispatch platform for a luxury chauffeur service in NYC: customer bookings, driver app with OTP verification, Stripe payments and an admin dashboard | Next.js · Stripe · Node.js |
+| **[AiveroTech](https://github.com/mimcry/Aiverotech)** | Company website with an AI assistant demo and contact pipeline | Next.js · TypeScript · Tailwind · Framer Motion |
+| **Swastha** | Clinic management and patient booking platform for Nepal: clinic search, appointments, SMS/Viber reminders, role-based access | Django/DRF · Next.js · Celery · Redis |
+
+---
+
+### 🧰 Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,python,django,postgres,mongodb,mysql,redis,docker,vercel,git,figma&perline=8" alt="Tech stack" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/OpenAI-API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Claude-API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/LangChain-AI%20Agents-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+</p>
+
+**AI & automation:** n8n workflows · AI agents · chatbots · API integrations · webhooks
+
+---
+
+### 💼 Work with me
+
+I help startups and small businesses ship **websites, web apps, mobile apps, AI agents and n8n automations** — fast, clean and affordable.
+👉 **[aiverotech.vercel.app](https://aiverotech.vercel.app)**
