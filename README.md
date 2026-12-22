@@ -27,7 +27,6 @@
 |---|---|---|
 | **[HiLux Limo](https://www.nychiluxlimo.com)** | Booking and dispatch platform for a luxury chauffeur service in NYC: customer bookings, driver app with OTP verification, Stripe payments and an admin dashboard | Next.js · Stripe · Node.js |
 | **[AiveroTech](https://github.com/mimcry/Aiverotech)** | Company website with an AI assistant demo and contact pipeline | Next.js · TypeScript · Tailwind · Framer Motion |
-| **Swastha** | Clinic management and patient booking platform for Nepal: clinic search, appointments, SMS/Viber reminders, role-based access | Django/DRF · Next.js · Celery · Redis |
 
 ---
 
