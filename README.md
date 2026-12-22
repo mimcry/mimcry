@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Salon Gautam 👋</h1>
-<h3 align="center">Software Engineer & Founder of <a href="https://aiverotech.com">AiveroTech</a> — building web apps, mobile apps and AI automation from Nepal 🇳🇵</h3>
+<h3 align="center">AI Engineer: I build agentic AI systems like voice receptionists, booking agents and computer-use automation, running in production for real businesses.</h3>
+<p align="center">Founder of <a href="https://aiverotech.com">AiveroTech</a></p>
 
 <p align="center">
   <a href="https://aiverotech.com"><img src="https://img.shields.io/badge/AiveroTech-Website-C2410C?style=for-the-badge&logoColor=white" alt="AiveroTech website"></a>
