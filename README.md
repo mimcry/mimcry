@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Salon Gautam 👋</h1>
-<h3 align="center">Software Engineer & Founder of <a href="https://aiverotech.vercel.app">AiveroTech</a> — building web apps, mobile apps and AI automation from Nepal 🇳🇵</h3>
+<h3 align="center">Software Engineer & Founder of <a href="https://aiverotech.com">AiveroTech</a> — building web apps, mobile apps and AI automation from Nepal 🇳🇵</h3>
 
 <p align="center">
-  <a href="https://aiverotech.vercel.app"><img src="https://img.shields.io/badge/AiveroTech-Website-C2410C?style=for-the-badge&logoColor=white" alt="AiveroTech website"></a>
+  <a href="https://aiverotech.com"><img src="https://img.shields.io/badge/AiveroTech-Website-C2410C?style=for-the-badge&logoColor=white" alt="AiveroTech website"></a>
   <a href="https://www.linkedin.com/in/salon-gautam-3633b1248/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.facebook.com/saalon.gautam"><img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="mailto:YOUR_EMAIL@aiverotech.com"><img src="https://img.shields.io/badge/Email-Contact-0F1629?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -17,7 +17,7 @@
 - 🤖 Building **AI chatbots, AI agents and workflow automation** for real businesses
 - ⚙️ Automation with **n8n**: connecting apps, CRMs, email, WhatsApp and AI into hands-free workflows
 - 🌍 Delivered a production booking platform for a **New York City** limousine company
-- 📫 Open to freelance, contract and agency partnership work: **[let's talk](https://aiverotech.vercel.app/#contact)**
+- 📫 Open to freelance, contract and agency partnership work: **[let's talk](https://aiverotech.com/#contact)**
 
 ---
 
@@ -50,4 +50,4 @@
 ### 💼 Work with me
 
 I help startups and small businesses ship **websites, web apps, mobile apps, AI agents and n8n automations** — fast, clean and affordable.
-👉 **[aiverotech.vercel.app](https://aiverotech.vercel.app)**
+👉 **[aiverotech.com](https://aiverotech.com)**
